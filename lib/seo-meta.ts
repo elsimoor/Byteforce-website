@@ -13,9 +13,9 @@ export const seoMeta: Record<string, { title: string; description: string }> = {
       "Développement de logiciel sur mesure au Maroc, depuis Casablanca : CRM, ERP et outil métier. Le code reste à vous. Devis sous 1 jour ouvré.",
   },
   "/crm-sur-mesure-maroc": {
-    title: "CRM sur mesure Maroc · Prix et démo · Byte Force",
+    title: "CRM sur mesure pour une PME au Maroc · Byte Force",
     description:
-      "CRM personnalisé pour entreprises au Maroc : pipeline, relances WhatsApp et devis en dirhams. 0 abonnement par utilisateur. Devis gratuit en 24h.",
+      "CRM sur mesure au Maroc pour une PME : étapes, devis et relances. Écrit depuis Casablanca. Pas de prix public. Réponse sous un jour ouvré.",
   },
   "/crm/logiciel-crm-personnalise": {
     title: "Logiciel CRM personnalisé pour une PME au Maroc",
@@ -23,9 +23,9 @@ export const seoMeta: Record<string, { title: string; description: string }> = {
       "Un CRM personnalisé reprend les étapes, les droits et les relances de l'entreprise. Le cadre général est le CRM sur mesure au Maroc. Devis sous 24h.",
   },
   "/developpement-logiciel-sur-mesure-maroc/crm": {
-    title: "CRM sur mesure Maroc · Prix et démo · Byte Force",
+    title: "CRM sur mesure pour une PME au Maroc · Byte Force",
     description:
-      "Créez votre CRM personnalisé au Maroc : suivi commercial, devis et relances automatiques. Équipe basée à Casablanca. Devis gratuit sous 24h.",
+      "CRM sur mesure au Maroc pour une PME : étapes, devis et relances. Écrit depuis Casablanca. Pas de prix public. Réponse sous un jour ouvré.",
   },
   "/developpement-logiciel-sur-mesure-maroc/crm/remplacer-excel": {
     title: "Remplacer Excel par un CRM au Maroc | BYTE FORCE",

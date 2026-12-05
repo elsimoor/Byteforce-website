@@ -15,6 +15,110 @@
       "focus": "URL inventory",
       "finishedAt": "2026-11-20T19:54:00+01:00",
       "report": "automated-90days/2026-11-20.md"
+    },
+    "2026-11-21": {
+      "day": 3,
+      "focus": "Geo URL template audit",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-11-21.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-11-22": {
+      "day": 4,
+      "focus": "Numeric query investigation",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-11-22.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-11-23": {
+      "day": 5,
+      "focus": "Geo page sample review",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-11-23.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-11-24": {
+      "day": 6,
+      "focus": "Indexation rules proposal",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-11-24.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-11-25": {
+      "day": 7,
+      "focus": "Sitemap and robots review",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-11-25.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-11-26": {
+      "day": 8,
+      "focus": "Canonical and duplicate audit",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-11-26.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-11-27": {
+      "day": 9,
+      "focus": "Metadata audit",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-11-27.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-11-28": {
+      "day": 10,
+      "focus": "Structured data audit",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-11-28.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-11-29": {
+      "day": 11,
+      "focus": "Technical performance audit",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-11-29.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-11-30": {
+      "day": 12,
+      "focus": "Internal linking audit",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-11-30.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-12-01": {
+      "day": 13,
+      "focus": "Lead tracking audit",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-12-01.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-12-02": {
+      "day": 14,
+      "focus": "Audit summary & approval",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-12-02.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-12-03": {
+      "day": 15,
+      "focus": "CRM intent map",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-12-03.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-12-04": {
+      "day": 16,
+      "focus": "CRM page content brief",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-12-04.md",
+      "note": "Caught up on 5 December with the other missed dates."
+    },
+    "2026-12-05": {
+      "day": 17,
+      "focus": "CRM page rewrite",
+      "finishedAt": "2026-12-05T19:45:00+01:00",
+      "report": "automated-90days/2026-12-05.md"
     }
   }
 }

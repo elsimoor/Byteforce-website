@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { SeoLandingView } from "@/components/seo-landing-view";
 import { openGraph } from "@/lib/open-graph";
 
-const crmTitle = "CRM sur mesure Maroc · Prix et démo · Byte Force";
+const crmTitle = "CRM sur mesure pour une PME au Maroc · Byte Force";
 const crmDescription =
-  "CRM sur mesure au Maroc pour PME : suivi commercial, devis, relances et WhatsApp. 0 abonnement par utilisateur, code 100% à vous. Devis gratuit sous 24h.";
+  "CRM sur mesure au Maroc pour une PME : étapes, devis et relances. Écrit depuis Casablanca. Pas de prix public. Réponse sous un jour ouvré.";
 const crmCanonical = "/developpement-logiciel-sur-mesure-maroc/crm";
 
 export const metadata: Metadata = {
@@ -20,105 +20,69 @@ export default function CrmSurMesureMarocPage() {
       <SeoLandingView
         path="/developpement-logiciel-sur-mesure-maroc/crm"
         badge="CRM & Gestion Commerciale"
-        h1="CRM sur mesure au Maroc : logiciel commercial personnalisé"
-        directAnswerSnippet="Un CRM sur mesure au Maroc coûte généralement entre 30 000 MAD et 80 000 MAD en investissement fixe, sans aucun abonnement par utilisateur. Conçu pour le cycle de vente marocain, il centralise vos prospects, automatise la génération de devis en dirhams, planifie les relances et intègre les alertes WhatsApp pour décupler les conversions de vos commerciaux."
-        metaDescription="CRM sur mesure au Maroc pour PME : suivi commercial, devis, relances et WhatsApp. 0 abonnement par utilisateur, code 100% à vous. Devis sous 24h."
-        priceStartingFrom="À partir de 30 000 MAD"
-        turnaroundTime="3 à 6 semaines"
+        h1="CRM sur mesure au Maroc pour une PME"
+        directAnswerSnippet="Un CRM sur mesure reprend les étapes commerciales, les devis et les relances de l'entreprise, sans ajouter une licence par personne. Byte Force l'écrit depuis le Technopark à Casablanca. Aucun prix n'est affiché : le montant suit les rôles, les pièces jointes et les outils déjà branchés. Le premier échange dure trente minutes. La réponse part sous un jour ouvré."
+        metaDescription="CRM sur mesure au Maroc pour une PME : étapes, devis et relances. Écrit depuis Casablanca. Pas de prix public. Réponse sous un jour ouvré."
         sections={[
           {
-            h2: "Pourquoi les CRM standards (Salesforce, HubSpot, Zoho) échouent-ils au Maroc ?",
+            h2: "Ce que le CRM tient, et ce qu'il ne tient pas",
             p: [
-              "La plupart des entreprises marocaines qui souscrivent à un CRM américain constatent un faible taux d'adoption par leurs commerciaux. Les raisons sont évidentes : formulaires trop longs avec 40 champs inutiles, devis rigides mal adaptés à la TVA et aux mentions légales marocaines, absence d'intégration fluide avec WhatsApp, et facturation mensuelle en dollars qui explose dès que l'équipe s'agrandit.",
-              "Notre CRM sur mesure est conçu pour être utilisé en moins de 3 clics par vos commerciaux, sur PC comme sur smartphone. Il reflète fidèlement vos étapes réelles de négociation : de la qualification du lead jusqu'à la signature et l'encaissement de l'acompte.",
+              "Le CRM sur mesure est le suivi commercial de cette entreprise : les étapes que l'équipe nomme déjà, les devis, les relances, les droits. Ce n'est pas le nom d'un abonnement. Il se justifie quand le pipeline tient dans la tête d'une personne, ou dans un fichier que deux commerciaux ne peuvent pas ouvrir ensemble.",
+              "Byte Force écrit les étapes utilisées, pas celles d'un modèle téléchargé. Un écran où tout le monde voit tout se décide. L'historique des relances reste dans l'outil, pas dans une boîte mail personnelle.",
             ],
             bullets: [
-              "Interface épurée : seulement les informations capitales pour conclure la vente.",
-              "Génération de devis et bons de commande PDF aux normes marocaines (ICE, IF, RC, TVA).",
-              "Relances programmées automatiques par email et notifications WhatsApp.",
-              "Aucune licence par utilisateur : vos 5, 20 ou 50 commerciaux ont chacun leur compte sans frais mensuels.",
+              "Les étapes du suivi, nommées comme l'équipe les nomme.",
+              "Qui voit les montants, qui exporte, qui efface.",
+              "Les relances et les devis dans le même dossier.",
+              "L'import du fichier actuel, avec les colonnes gardées et celles jetées.",
             ],
           },
           {
-            h2: "Les fonctionnalités clés de votre CRM marocain sur mesure",
+            h2: "La seule fiche CRM publiée",
             p: [
-              "Chaque module est configuré selon vos priorités commerciales :",
-            ],
-            bullets: [
-              "Pipeline de vente visuel (Kanban) : suivez d'un coup d'œil vos affaires par statut (Nouveau, Visite, Devis envoyé, Négociation, Gagné).",
-              "Historique client 360° : compte-rendu des appels, emails échangés, historique des devis et factures associées.",
-              "Intégration WhatsApp Business : envoyez vos propositions commerciales et recevez des confirmations directement dans le CRM.",
-              "Tableaux de bord de direction : suivez en temps réel le chiffre d'affaires prévisionnel, le taux de closing et la performance individuelle de chaque commercial.",
-              "Droits d'accès personnalisés : chaque commercial ne voit que son portefeuille, la direction a la vision consolidée.",
+              "Le catalogue public montre le CRM Cocoinbox, en ligne depuis Montréal en 2026. La page décrit la boîte, les fiches, et les colonnes Nouveau, Qualifié, Devis et Gagné. Les montants dessinés sur cette capture ne sont pas un chiffre du studio.",
+              "Il n'y a pas, dans le catalogue, un second CRM présenté comme celui d'une entreprise casablancaise. On ne comble pas ce manque avec un autre projet.",
             ],
           },
           {
-            h2: "CRM pour une PME : clients, équipe et relances",
+            h2: "Excel, le standard, et le premier échange",
             p: [
-              "Une PME a besoin d'un état par affaire, pas du catalogue d'un éditeur. Le commercial voit ses clients. La direction voit l'équipe. Une relance part parce qu'un devis n'a pas de réponse, pas parce qu'un robot écrit à la place des gens.",
-              "Le passage depuis Excel se décide quand le classeur est devenu la mémoire commerciale. Le cadre de ce passage est la page remplacer Excel par un CRM. Le premier échange sert aussi à dire quand Excel doit rester.",
-            ],
-          },
-          {
-            h2: "De la feuille Excel au CRM en moins d'un mois",
-            p: [
-              "La transition depuis vos fichiers Excel existants est fluide et sans interruption de votre activité commerciale. Nous prenons en charge la déduplication et l'importation de vos bases contacts, puis nous formons vos équipes lors d'un atelier pratique d'une demi-journée à Casablanca ou en visio.",
+              "Le passage depuis un tableur se regarde à part, quand le fichier fait office de tout le suivi. Le premier échange se fait souvent avec ce fichier ouvert : colonnes mortes, colonnes qui servent de commentaire, colonne qui est le seul historique client.",
+              "À Casablanca, la rencontre peut se faire au Technopark, boulevard Dammam, Aïn Chock, en semaine de 9 h à 19 h. Ailleurs, on demande le fichier avant le rendez-vous. Trente minutes suffisent souvent. Le périmètre écrit vient avant le code et avant le montant.",
             ],
           },
         ]}
-        comparison={{
-          title: "Comparatif : CRM sur mesure Byte Force vs Abonnements SaaS",
-          headers: ["Fonctionnalité", "CRM Byte Force", "HubSpot / Salesforce / Zoho"],
-          rows: [
-            {
-              feature: "Prix pour 10 commerciaux",
-              byteforce: "Investissement fixe (dès 30 000 MAD, 0 MAD/mois)",
-              alternative: "1 500 à 4 000 MAD / mois renouvelable à vie",
-            },
-            {
-              feature: "Devis conformes Maroc",
-              byteforce: "100% conformes (ICE, RC, IF, TVA 20%)",
-              alternative: "Modèles rigides anglo-saxons difficiles à adapter",
-            },
-            {
-              feature: "Connexion WhatsApp",
-              byteforce: "Intégrée nativement au flux commercial",
-              alternative: "Nécessite des extensions tierces payantes complexes",
-            },
-            {
-              feature: "Adoption par l'équipe",
-              byteforce: "Prise en main en 15 minutes (écrans épurés)",
-              alternative: "Usine à gaz, souvent abandonnée par les vendeurs",
-            },
-          ],
-        }}
         faqs={[
           {
-            q: "Combien de temps faut-il pour déployer un CRM sur mesure ?",
-            a: "Comptez entre 3 et 6 semaines de la validation du cahier des charges jusqu'à la mise en production avec vos données migrées.",
+            q: "Quel est le prix d'un CRM sur mesure au Maroc ?",
+            a: "Aucun prix de CRM n'est publié. Le montant suit le nombre de rôles, les pièces jointes, les relances et les outils déjà branchés. Le devis se discute après le périmètre, en dirhams pour une société au Maroc.",
           },
           {
-            q: "Nos données clients sont-elles sécurisées et hébergées au Maroc ?",
-            a: "Oui. Nous pouvons héberger votre CRM sur des serveurs souverains au Maroc (ex. Datacenter certifié) ou sur un cloud privé haute sécurité. Vos données clients restent votre propriété exclusive et ne sont jamais revendues.",
+            q: "Quel délai est publié ?",
+            a: "Aucun délai de livraison n'est affiché. Le premier échange dure trente minutes. La réponse part sous un jour ouvré. Le calendrier s'écrit avec le périmètre.",
           },
           {
-            q: "Peut-on connecter le CRM à notre logiciel de facturation ou ERP ?",
-            a: "Oui, via API REST, nous pouvons synchroniser vos affaires gagnées avec vos outils de facturation ou de comptabilité existants.",
+            q: "Où sont les données, et à qui est le code ?",
+            a: "À la remise, le client possède le code, le dépôt et les comptes d'hébergement livrés. Le bureau de Byte Force est à Casablanca. Le lieu d'hébergement se choisit dans le périmètre, il n'est pas annoncé ici comme un datacenter nommé.",
+          },
+          {
+            q: "Peut-on brancher la facturation ou un autre outil ?",
+            a: "Un branchement se décide s'il est dans le périmètre. Il n'est pas inclus par défaut, et aucun connecteur n'est présenté comme déjà livré pour un logiciel de facturation précis.",
           },
         ]}
         relatedLinks={[
-          { href: "/developpement-logiciel-sur-mesure-maroc", label: "Développement logiciel sur mesure Maroc" },
+          { href: "/realisations/crm-cocoinbox", label: "CRM Cocoinbox, la fiche publiée" },
           { href: "/developpement-logiciel-sur-mesure-maroc/crm/remplacer-excel", label: "Remplacer Excel par un CRM" },
           { href: "/crm/logiciel-crm-personnalise", label: "Quand le cycle ne rentre pas dans un CRM standard" },
-          { href: "/insights/cout-crm-personnalise", label: "Combien coûte un CRM sur mesure" },
-          { href: "/insights/crm-ou-excel", label: "Guide CRM vs Excel" },
+          { href: "/insights/crm-ou-excel", label: "CRM ou Excel" },
+          { href: "/developpement-logiciel-sur-mesure-maroc", label: "Développement logiciel sur mesure au Maroc" },
         ]}
         cityLinks={[
-          { href: "/developpement-logiciel-casablanca", label: "CRM Casablanca" },
-          { href: "/villes/marrakech", label: "CRM Marrakech" },
-          { href: "/villes/tanger", label: "CRM Tanger" },
-          { href: "/villes/agadir", label: "CRM Agadir" },
-          { href: "/villes/rabat", label: "CRM Rabat" },
+          { href: "/geo-location/crm/ma/casablanca", label: "CRM à Casablanca" },
+          { href: "/geo-location/crm/ma/rabat", label: "CRM à Rabat" },
+          { href: "/geo-location/crm/ma/marrakech", label: "CRM à Marrakech" },
+          { href: "/geo-location/crm/ma/tanger", label: "CRM à Tanger" },
+          { href: "/geo-location/crm/ma/agadir", label: "CRM à Agadir" },
         ]}
       />
     </main>
