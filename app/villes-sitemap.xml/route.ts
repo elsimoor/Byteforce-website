@@ -26,10 +26,13 @@ function escapeXml(unsafe: string) {
 
 export async function GET() {
   const date = "2026-10-12";
-  const entries = cityPages.map((city) => ({
-    loc: `${site.url}/villes/${city.slug}`,
-    lastmod: date,
-  }));
+  const entries = [
+    { loc: `${site.url}/villes`, lastmod: date },
+    ...cityPages.map((city) => ({
+      loc: `${site.url}/villes/${city.slug}`,
+      lastmod: date,
+    })),
+  ];
 
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
