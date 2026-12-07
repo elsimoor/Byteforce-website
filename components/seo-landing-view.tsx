@@ -35,6 +35,9 @@ export type SeoLandingProps = {
   faqs: LandingFaq[];
   relatedLinks: { href: string; label: string }[];
   cityLinks?: { href: string; label: string }[];
+  responseLabel?: string;
+  formTitle?: string;
+  formIntro?: string;
 };
 
 export function SeoLandingView({
@@ -50,6 +53,9 @@ export function SeoLandingView({
   faqs,
   relatedLinks,
   cityLinks,
+  responseLabel = "Réponse sous 24h ouvrées",
+  formTitle = "Obtenez un devis précis sous 24h",
+  formIntro = "Décrivez votre projet en quelques lignes. Un ingénieur logiciel étudie votre besoin et vous répond avec une première estimation de coût et de délai.",
 }: SeoLandingProps) {
   const whatsappUrl = `https://wa.me/${site.phone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
     `Bonjour Byte Force, je souhaite un devis gratuit pour : ${h1}`
@@ -148,7 +154,7 @@ export function SeoLandingView({
             </div>
             <div className="flex flex-col">
               <span className="font-mono text-xs font-bold text-slate-400 uppercase">Réactivité</span>
-              <span className="text-sm font-semibold text-slate-800">Réponse sous 24h ouvrées</span>
+              <span className="text-sm font-semibold text-slate-800">{responseLabel}</span>
             </div>
             <div className="flex flex-col">
               <span className="font-mono text-xs font-bold text-slate-400 uppercase">Propriété</span>
@@ -283,10 +289,10 @@ export function SeoLandingView({
             <div className="max-w-xl">
               <span className="font-mono text-xs font-bold text-primary uppercase">Cadrage & Chiffrage</span>
               <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-950 sm:text-3xl">
-                Obtenez un devis précis sous 24h
+                {formTitle}
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                Décrivez votre projet en quelques lignes. Un ingénieur logiciel étudie votre besoin et vous répond avec une première estimation de coût et de délai.
+                {formIntro}
               </p>
             </div>
             <div className="mt-8">

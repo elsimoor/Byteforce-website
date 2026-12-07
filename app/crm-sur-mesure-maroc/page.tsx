@@ -84,6 +84,9 @@ export default function CrmSurMesureMarocPage() {
           { href: "/geo-location/crm/ma/tanger", label: "CRM à Tanger" },
           { href: "/geo-location/crm/ma/agadir", label: "CRM à Agadir" },
         ]}
+        responseLabel="Réponse sous un jour ouvré"
+        formTitle="Décrire le périmètre"
+        formIntro="Le premier échange dure trente minutes. La réponse part sous un jour ouvré. Aucun prix n'est publié avant le périmètre."
       />
     </main>
   );

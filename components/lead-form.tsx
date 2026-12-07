@@ -79,7 +79,7 @@ export function LeadForm({
   const [service, setService] = useState(initial?.service && knownServices.has(initial.service) ? initial.service : "");
   const [budget, setBudget] = useState(initial?.budget && budgets.includes(initial.budget as (typeof budgets)[number]) ? initial.budget : "");
   const [message, setMessage] = useState(initial?.message ?? "");
-  const [fromList, setFromList] = useState(Boolean(initial?.service || initial?.message));
+  const [fromList, setFromList] = useState(false);
   const router = useRouter();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const draftRef = useRef<Draft | null>(null);

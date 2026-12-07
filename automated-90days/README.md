@@ -2,7 +2,7 @@
 
 Morocco time. One row of `calendar.csv` per date. If that date is already listed in `status.json`, do nothing until the next date.
 
-21 November through 5 December were caught up together on 5 December 2026. The next open date is 6 December.
+21 November through 5 December were caught up together on 5 December 2026. 6 December is still open. 7 December is done.
 
 | Date | Day | Focus | Report |
 | --- | --- | --- | --- |
@@ -23,3 +23,4 @@ Morocco time. One row of `calendar.csv` per date. If that date is already listed
 | 2026-12-03 | 15 | CRM intent map | [2026-12-03.md](2026-12-03.md) |
 | 2026-12-04 | 16 | CRM page content brief | [2026-12-04.md](2026-12-04.md) |
 | 2026-12-05 | 17 | CRM page rewrite | [2026-12-05.md](2026-12-05.md) |
+| 2026-12-07 | 19 | CRM technical validation | [2026-12-07.md](2026-12-07.md) |

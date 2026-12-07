@@ -119,6 +119,13 @@
       "focus": "CRM page rewrite",
       "finishedAt": "2026-12-05T19:45:00+01:00",
       "report": "automated-90days/2026-12-05.md"
+    },
+    "2026-12-07": {
+      "day": 19,
+      "focus": "CRM technical validation",
+      "finishedAt": "2026-12-07T18:41:00+01:00",
+      "report": "automated-90days/2026-12-07.md",
+      "note": "7 December only. 6 December (supporting pages) was not run."
     }
   }
 }
